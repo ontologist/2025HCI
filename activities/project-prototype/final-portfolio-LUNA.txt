@@ -1,0 +1,169 @@
+TEAM PROJECT: FINAL PORTFOLIO
+チームプロジェクト：最終ポートフォリオ
+
+HCI-101 Introduction to Human-Computer Interaction | Points: 100 | 配点：100点
+Due: January 12, 24:00 | 締切：1月12日 24:00
+Submit: this assignment in LUNA, as group work: one PDF per team, in English or Japanese | 提出：LUNAのこの課題から、グループワークとしてチームで1つのPDF（英語または日本語）
+Work style: team (same teams as the prototype) | 進め方：チーム（プロトタイプと同じチーム）
+
+------------------------------------------------------------
+1. OVERVIEW | 概要
+------------------------------------------------------------
+
+Your team has built a prototype and presented it to the class. The final portfolio brings together everything you did in this course in one document: the course tasks, the prototype and how it changed, the presentation, a user manual for the prototype, and a final section on the prototype's main functions and whether you plan to turn it into a commercial app.
+
+Think of the portfolio as something you could show to a future employer or investor: it tells the story of your project from the first research to the final design.
+
+Grading is generous: if a section is there and shows a reasonable team effort, it gets full points.
+
+チームでプロトタイプを作り、クラス全体の前で発表しました。最終ポートフォリオは、この授業で行ったすべてを1つの文書にまとめるものです。授業の課題、プロトタイプとその変化、発表、プロトタイプのユーザーマニュアル、そしてプロトタイプの主な機能と、それを商用アプリに発展させる予定があるかについての最後のセクションです。
+
+ポートフォリオは、将来の就職先や投資家に見せられるものと考えてください。最初の調査から最終デザインまで、プロジェクトの物語を伝えるものです。
+
+評価は甘めです。そのセクションがあり、チームとして妥当な努力が見られれば満点です。
+
+------------------------------------------------------------
+2. WHAT TO SUBMIT | 提出するもの
+------------------------------------------------------------
+
+One PDF: TeamName_FinalPortfolio.pdf (about 20–40 pages; English or Japanese is fine)
+PDF 1つ：TeamName_FinalPortfolio.pdf（20〜40ページ程度、英語でも日本語でもよい）
+
+This is a LUNA group assignment: any one member submits for the team, and the submission counts for everyone in the group. Every member's name must be on the cover page.
+これはLUNAのグループ課題です。メンバーの誰か1人が提出すれば、グループ全員の提出になります。表紙にはメンバー全員の名前を書くこと。
+
+The portfolio has these parts, in this order:
+ポートフォリオは、次の順番で構成します。
+
+PART 0. Cover and contents | 表紙と目次
+   - Team name, project title, all members (name and student number)
+   - The link to your final Figma prototype (clickable, shared as "Anyone with the link, can view", tested in a private window)
+   - Table of contents with page numbers
+   チーム名、プロジェクト名、メンバー全員（名前と学籍番号）。最終Figmaプロトタイプのリンク（クリックできる形で。「リンクを知っている全員・閲覧可能」で共有し、プライベートウィンドウでテストしたもの）。ページ番号つきの目次。
+
+PART 1. Project overview (1 page) | プロジェクトの概要（1ページ）
+   - The problem, who the users are, and what your interface (chatbot or smart device) does for them
+   - The main task your prototype supports
+   問題、ユーザーは誰か、あなたたちのインターフェース（チャットボットまたはスマートデバイス）がユーザーのために何をするか。プロトタイプが支える主なタスク。
+
+PART 2. Course tasks | 授業の課題
+   Include the work from the course tasks below. For individual tasks, include each member's work (it can be shortened to the main points) and add a short team summary: what you learned and how it shaped your prototype.
+   次の授業の課題の成果を入れる。個人の課題は、メンバー全員の成果を入れ（要点に短くしてよい）、チームのまとめを短く加える：何が分かり、それがプロトタイプにどう影響したか。
+
+   2.1 Human factors audit (Week 2) | ヒューマンファクター監査（第2週）
+   2.2 Week 3 activity: your answers to the activity in Slides 12 and 13 | 第3週の活動：スライド12・13の活動への回答
+   2.3 Personas, journey map, scenarios, and design requirements (Week 4) | ペルソナ、ジャーニーマップ、シナリオ、デザイン要件（第4週）
+   2.4 Storyboards (Week 5), if your team made them | ストーリーボード（第5週）、作った場合
+   2.5 Prototype: your Stage 1 link and screenshots, your final version as presented in class, and the improvements you made after Stage 1 and why (based on the lectures on HCI principles for chatbots and HCI in general) | プロトタイプ：ステージ1のリンクとスクリーンショット、授業で発表した最終版、ステージ1の後に行った改善とその理由（チャットボットのためのHCIの原則とHCI全般の原則の授業に基づく）
+   2.6 Class presentation: your slides (or the main slides), the feedback you received, and what you changed or would change because of it | 授業での発表：スライド（または主なスライド）、受けたフィードバック、それを受けて変えたこと・変えたいこと
+
+   If a member did not do one of the individual tasks, write "not done" for that member. Do not leave it out silently.
+   メンバーが個人の課題をしていない場合は、そのメンバーについて「未実施」と書くこと。黙って省かないこと。
+
+PART 3. User manual for the prototype | プロトタイプのユーザーマニュアル
+   Write the manual for a new user who has never seen your prototype. Use screenshots.
+   プロトタイプを初めて見る新しいユーザーのためにマニュアルを書く。スクリーンショットを使うこと。
+   - Getting started: what the prototype is for, who it is for, and how to open it | はじめに：何のためのプロトタイプか、誰のためか、どう開くか
+   - Main functions: one section per function (at least 3), each with what it does, step-by-step instructions, and screenshots | 主な機能：機能ごとに1セクション（3つ以上）。それぞれ、何をするか、手順、スクリーンショット
+   - For a chatbot: examples of what the user can type or say, and what the bot can and cannot do | チャットボットの場合：ユーザーが入力・発話できることの例と、ボットにできること・できないこと
+   - When something goes wrong: error messages or problems the user may see, and what to do | うまくいかないとき：ユーザーが目にするかもしれないエラーメッセージや問題と、その対処法
+   - Accessibility: features that help users with different needs (for example, text size, contrast, voice, simple language) | アクセシビリティ：さまざまなニーズを持つユーザーを助ける機能（例：文字の大きさ、コントラスト、音声、やさしい言葉）
+   - Limitations: what the prototype does not do yet (it is a prototype, not a finished app) | 制限：プロトタイプにまだできないこと（完成したアプリではなく、プロトタイプです）
+
+PART 4. Main functions and the future of the prototype | 主な機能とプロトタイプの将来
+   4.1 Main functions: a short summary (about half a page) of the prototype's main functions and the user need each one meets
+       主な機能：プロトタイプの主な機能と、それぞれが満たすユーザーのニーズの短いまとめ（半ページ程度）
+   4.2 Commercial app: does your team plan to evolve the prototype into a commercial app? Answer yes, maybe, or no, and explain why.
+       商用アプリ：チームとして、プロトタイプを商用アプリに発展させる予定はあるか。「はい」「たぶん」「いいえ」で答え、理由を説明する。
+       - If yes or maybe: who would pay or use it, what similar apps already exist and how yours is different, how it could make money (or be funded), what would still need to be built (for example, a real AI or back end, data, security), the next 3 steps, and the main risks
+         「はい」「たぶん」の場合：誰が使い、誰がお金を払うか。似たアプリはすでにあるか、あなたたちのものはどう違うか。どう収益を上げるか（または資金を得るか）。まだ作る必要があるもの（例：本物のAIやバックエンド、データ、セキュリティ）。次の3ステップ。主なリスク。
+       - If no: why not, and what would have to change for it to become worth building
+         「いいえ」の場合：その理由と、作る価値があるものになるには何が変わる必要があるか。
+       - Either way: the ethical and legal points a real app would need to handle, for example personal information (Japan's Act on the Protection of Personal Information), accessibility, and being transparent about AI
+         どちらの場合も：本物のアプリが対応すべき倫理的・法的な点。例：個人情報（個人情報保護法）、アクセシビリティ、AIについての透明性。
+
+PART 5. Team contributions and AI use | チームの貢献とAIの使用
+   - Who did what, for each part of the portfolio and the project | ポートフォリオとプロジェクトの各部分を、誰が担当したか
+   - AI transparency log: which AI tools you used, for which parts, and what you checked or changed (or "No AI used"). Label AI-generated images. | AI透明性ログ：どのAIツールを、どの部分に使い、何を確認・変更したか（または「AI不使用」）。AIが生成した画像には表示をつける。
+
+------------------------------------------------------------
+3. RUBRIC (100 POINTS) | 評価基準（100点）
+------------------------------------------------------------
+
+Grading is generous: if a part is there and shows a reasonable team effort, it gets full points. "Partial" still earns most of the points.
+If the prototype link does not open, the instructor will contact your team once, and you will have 48 hours to fix the sharing settings with no penalty.
+評価は甘めです。その部分があり、チームとして妥当な努力が見られれば満点です。「一部」でも点数の大部分がつきます。
+プロトタイプのリンクが開けない場合は、教員がチームに一度連絡します。48時間以内に共有設定を直せば減点しません。
+
+R1  Course tasks (Part 2) — 25 points | 授業の課題（パート2） — 25点
+    Full (25): all the course tasks are included, with every member's individual work (or "not done"), and a short team summary for each.
+    Partial (15): some tasks or team summaries are missing.
+    Missing (0): no course tasks.
+    満点（25）：授業の課題がすべて入っており、メンバー全員の個人の成果（または「未実施」）と、それぞれのチームのまとめがある。一部（15）：一部の課題やチームのまとめが欠けている。なし（0）：授業の課題がない。
+
+R2  Prototype and presentation (Parts 0, 1, 2.5, 2.6) — 15 points | プロトタイプと発表（パート0、1、2.5、2.6） — 15点
+    Full (15): the final prototype link plays; the project overview is clear; Stage 1, the final version with the improvements made since Stage 1, and the presentation are included, with the feedback and what you changed.
+    Partial (10): the link has problems, or the overview, the improvements, or the presentation feedback is missing.
+    Missing (0): no prototype.
+    満点（15）：最終プロトタイプのリンクが再生でき、プロジェクトの概要が分かりやすい。ステージ1、ステージ1の後の改善を含む最終版、発表が入っており、フィードバックと変えたことが書かれている。一部（10）：リンクに問題がある、または概要、改善点、発表のフィードバックのどれかが欠けている。なし（0）：プロトタイプがない。
+
+R3  User manual (Part 3) — 25 points | ユーザーマニュアル（パート3） — 25点
+    Full (25): a new user could use the prototype with this manual: getting started, at least 3 main functions with steps and screenshots, what to do when something goes wrong, accessibility, and limitations.
+    Partial (15): fewer than 3 functions, few screenshots, or some sections missing.
+    Missing (0): no manual.
+    満点（25）：新しいユーザーがこのマニュアルでプロトタイプを使える。はじめに、手順とスクリーンショットつきの主な機能3つ以上、うまくいかないときの対処法、アクセシビリティ、制限。一部（15）：機能が3つ未満、スクリーンショットが少ない、または一部のセクションが欠けている。なし（0）：マニュアルがない。
+
+R4  Main functions and the future (Part 4) — 25 points | 主な機能と将来（パート4） — 25点
+    Full (25): a clear summary of the main functions and the needs they meet; a yes, maybe, or no answer on a commercial app, with reasons and the points listed for that answer; ethical and legal points included.
+    Partial (15): the answer has few reasons, or the summary or the ethical and legal points are missing.
+    Missing (0): no Part 4.
+    満点（25）：主な機能と、それが満たすニーズの分かりやすいまとめ。商用アプリについて「はい」「たぶん」「いいえ」の答えがあり、理由と、その答えに求められる点が書かれている。倫理的・法的な点が入っている。一部（15）：理由が少ない、またはまとめか倫理的・法的な点が欠けている。なし（0）：パート4がない。
+
+R5  Team contributions and AI use (Part 5) — 5 points | チームの貢献とAIの使用（パート5） — 5点
+    Full (5): who did what, and the AI transparency log (or "No AI used"), with AI-generated images labeled.
+    Partial (3): very short, or one of these missing.
+    Missing (0): no Part 5.
+    満点（5）：誰が何を担当したか、AI透明性ログ（または「AI不使用」）があり、AIが生成した画像に表示がある。一部（3）：とても短い、またはどれかが欠けている。なし（0）：パート5がない。
+
+R6  Organization — 5 points | 構成 — 5点
+    Full (5): cover with all members and the link, table of contents with page numbers, parts in order, readable screenshots.
+    Partial (3): hard to follow in places, or no table of contents.
+    Missing (0): no clear structure.
+    満点（5）：メンバー全員とリンクが載った表紙、ページ番号つきの目次、順番どおりのパート、読みやすいスクリーンショット。一部（3）：ところどころ分かりにくい、または目次がない。なし（0）：構成が分からない。
+
+------------------------------------------------------------
+4. SUBMISSION CHECKLIST (ADD IT AS THE LAST PAGE OF YOUR PDF)
+   提出チェックリスト（PDFの最後のページに入れる）
+------------------------------------------------------------
+
+Final prototype link: https://www.figma.com/proto/______________
+Team name: ______________
+[ ] Cover: team name, project title, all members (name and student number), clickable prototype link
+[ ] Prototype link shared as "Anyone with the link, can view", no password, tested in a private window
+[ ] Table of contents with page numbers
+[ ] Part 1: project overview
+[ ] Part 2: Week 2, Week 3, Week 4 (and Week 5 storyboards, if made), with every member's work or "not done", and a team summary for each
+[ ] Part 2: Prototype Stage 1, the final version with improvements since Stage 1, and the class presentation with feedback
+[ ] Part 3: user manual with at least 3 main functions, steps, and screenshots
+[ ] Part 3: what to do when something goes wrong, accessibility, and limitations
+[ ] Part 4: main functions summary and a yes, maybe, or no answer on a commercial app, with reasons
+[ ] Part 4: ethical and legal points (personal information, accessibility, AI transparency)
+[ ] Part 5: who did what, and the AI transparency log (or "No AI used")
+[ ] No real personal information in the prototype or the portfolio, except team members' names and student numbers on the cover
+[ ] File name: TeamName_FinalPortfolio.pdf
+[ ] AI tools used: ______________
+
+------------------------------------------------------------
+5. RULES | ルール
+------------------------------------------------------------
+
+- The portfolio is a team document. Plan it together and divide the parts fairly. Part 5 must show who did what.
+  ポートフォリオはチームの文書です。一緒に計画し、パートを公平に分担すること。パート5で誰が何をしたかを示すこと。
+- Use placeholder data in the prototype and screenshots: no real names (other than the team members on the cover), phone numbers, addresses, or photos of real people.
+  プロトタイプとスクリーンショットには仮のデータを使う：（表紙のチームメンバーを除き）実在の名前、電話番号、住所、実在の人の写真は使わない。
+- If you used AI (for example, ChatGPT, Gemini, Claude, Copilot, Figma AI, or an image generator), say what you used and for what in Part 5, and label AI-generated images. Write the portfolio in your own words. AI is a tool, not a team member or author.
+  AI（例：ChatGPT、Gemini、Claude、Copilot、Figma AI、画像生成ツール）を使った場合は、何を何に使ったかをパート5に書き、AIが生成した画像には表示をつける。ポートフォリオは自分たちの言葉で書くこと。AIは道具であり、チームのメンバーや著者ではない。
+- Check facts you include in Part 4 (for example, competitors, prices, or laws). Give the source for each, because AI and websites can be wrong or out of date.
+  パート4に入れる事実（例：競合、価格、法律）は確認すること。AIやウェブサイトは誤っていたり古かったりすることがあるため、それぞれ出典を示すこと。
+- Do not use logos, characters, or images you do not have the right to use.
+  使う権利のないロゴ、キャラクター、画像は使わない。

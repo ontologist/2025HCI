@@ -1,0 +1,151 @@
+TEAM PROJECT: PROTOTYPE STAGE 1
+チームプロジェクト：プロトタイプ ステージ1
+
+HCI-101 Introduction to Human-Computer Interaction | Points: 100 | 配点：100点
+Due: December 8, 24:00 | 締切：12月8日 24:00
+Submit: this assignment in LUNA, as group work: one submission per team (PDF + Figma link) | 提出：LUNAのこの課題から、グループワークとしてチームで1回（PDF＋Figmaリンク）
+Work style: team | 進め方：チーム
+
+------------------------------------------------------------
+1. OVERVIEW | 概要
+------------------------------------------------------------
+
+Submit your team's first working prototype from Figma: a PDF of screenshots and a link that lets the instructor play the prototype and click through it as a user would.
+
+This is Stage 1 of 2. Stage 1 shows your idea as it is now. In the next few weeks, the lectures cover HCI principles for chatbots and HCI in general. In Stage 2, you will improve this prototype using those principles and show what you changed and why. So keep this version: you will compare against it in Stage 2.
+
+Stage 1 is graded generously. We are looking for a prototype that plays and shows your idea, not a polished product.
+
+チームで作ったFigmaの最初のプロトタイプを提出します。スクリーンショットのPDFと、教員がプロトタイプを再生し、ユーザーと同じようにクリックして操作できるリンクです。
+
+これは2段階のうちのステージ1です。ステージ1では、今のアイデアをそのまま見せます。これから数週間の授業で、チャットボットのためのHCIの原則と、HCI全般の原則を学びます。ステージ2では、それらの原則を使ってこのプロトタイプを改善し、何をなぜ変えたかを示します。そのため、このバージョンは残しておいてください。ステージ2で比較に使います。
+
+ステージ1は甘めに評価します。完成度の高い製品ではなく、動いてアイデアが伝わるプロトタイプを求めています。
+
+------------------------------------------------------------
+2. WHAT TO SUBMIT | 提出するもの
+------------------------------------------------------------
+
+A. Figma prototype link (put it on the PDF cover page as a clickable link)
+   Figmaのプロトタイプリンク（PDFの表紙に、クリックできるリンクとして書く）
+   - The prototype link, which starts with https://www.figma.com/proto/
+     プロトタイプのリンク（https://www.figma.com/proto/ で始まる）
+   - It must open for anyone with the link, without asking for access (see Section 3)
+     リンクを知っている人なら誰でも、アクセスのリクエストなしで開けること（3章を参照）
+
+B. Screenshots PDF | スクリーンショットのPDF
+   Name: TeamName_PrototypeStage1.pdf
+   English or Japanese is fine. | 英語でも日本語でもよい。
+   Contents | 内容:
+   1. Cover page: team name, all members (name and student number), project title, the Figma link
+      表紙：チーム名、メンバー全員（名前と学籍番号）、プロジェクト名、Figmaのリンク
+   2. Concept (3–5 lines): who the user is, what task they want to do, and what your interface (chatbot or smart device) does for them
+      コンセプト（3〜5行）：ユーザーは誰か、どんなタスクをしたいか、あなたたちのインターフェース（チャットボットまたはスマートデバイス）が何をするか
+   3. Screenshots of the main flow, in order, each with a one-line caption (what the user does on this screen)
+      主な流れのスクリーンショットを順番に。それぞれに1行の説明（この画面でユーザーが何をするか）
+   4. At least one error or recovery moment: for example, the chatbot does not understand, the user makes a mistake, or something fails, and how the user gets back on track
+      エラーや回復の場面を1つ以上：例えば、チャットボットが理解できない、ユーザーが間違える、何かが失敗する。そして、ユーザーがどう元に戻るか
+   5. Team notes (half a page): what works, what does not work yet, 2–3 things you want to improve in Stage 2, who did what, and AI use
+      チームメモ（半ページ）：うまくいっていること、まだうまくいかないこと、ステージ2で改善したいこと2〜3個、誰が何をしたか、AIの使用
+
+This is a LUNA group assignment: any one member submits for the team, and the submission counts for everyone in the group. Every member's name must still be on the cover page.
+これはLUNAのグループ課題です。メンバーの誰か1人が提出すれば、グループ全員の提出になります。表紙にはメンバー全員の名前を書くこと。
+
+------------------------------------------------------------
+3. HOW TO SHARE YOUR FIGMA PROTOTYPE | Figmaプロトタイプの共有方法
+------------------------------------------------------------
+
+The instructor must be able to open your link and play the prototype without logging in to your team or asking for access. Do these steps before you submit. (Button names may differ slightly depending on your Figma version and language.)
+教員が、あなたたちのチームにログインしたりアクセスをリクエストしたりせずに、リンクを開いてプロトタイプを再生できる必要があります。提出前に次の手順を行ってください。（ボタンの名前は、Figmaのバージョンや言語によって少し違うことがあります。）
+
+Step 1. Set the starting screen | 開始画面を設定する
+   In your Figma Design file, open the Prototype tab on the right. Select the first screen (frame) of your main flow and add a flow starting point. Name the flow (for example, "Main flow").
+   Figmaのデザインファイルで、右側の「プロトタイプ」タブを開く。主な流れの最初の画面（フレーム）を選び、フローの開始点を追加する。フローに名前をつける（例：「Main flow」）。
+
+Step 2. Play it yourself | 自分で再生する
+   Click the Present (play ▶) button at the top right. Click through the whole main flow and the error/recovery moment. Fix any dead ends (a screen with no way forward or back).
+   右上の「プレゼンテーション」（再生 ▶）ボタンを押す。主な流れ全体とエラー・回復の場面を最後までクリックして確認する。行き止まり（進むことも戻ることもできない画面）があれば直す。
+
+Step 3. Share the prototype | プロトタイプを共有する
+   In the prototype view, click "Share prototype" (or "Share" at the top right of the file). Under who has access, choose "Anyone with the link" and "can view". Do not set a password. Then click "Copy link". The link should start with https://www.figma.com/proto/
+   プロトタイプ画面で「プロトタイプを共有」（またはファイル右上の「共有」）を押す。アクセスできる人で「リンクを知っている全員」と「閲覧可能」を選ぶ。パスワードは設定しない。「リンクをコピー」を押す。リンクは https://www.figma.com/proto/ で始まるはずです。
+
+Step 4. Test the link in a private window | プライベートウィンドウでリンクをテストする
+   Open a private (incognito) browser window, where you are not logged in to Figma, and paste the link. The prototype should start on your first screen and play. If you see "Request access" or a login page, go back to Step 3.
+   Figmaにログインしていないプライベート（シークレット）ウィンドウを開き、リンクを貼り付ける。最初の画面からプロトタイプが再生されればOK。「アクセスをリクエスト」やログイン画面が出たら、手順3に戻る。
+
+Step 5. Save a Stage 1 version | ステージ1のバージョンを保存する
+   In Figma, save a version named "Stage 1" (File menu → Save to version history). For Stage 2, work on a duplicated page or a copy of the file, so that this link still shows Stage 1 until it is graded.
+   Figmaで「Stage 1」という名前のバージョンを保存する（ファイルメニュー → バージョン履歴に保存）。ステージ2では、ページを複製するかファイルのコピーで作業し、採点が終わるまでこのリンクがステージ1を表示するようにする。
+
+If your school or team account does not allow "Anyone with the link", move the file to a personal Figma account (the free Starter plan is fine) and share it from there.
+学校やチームのアカウントで「リンクを知っている全員」が選べない場合は、ファイルを個人のFigmaアカウント（無料のStarterプランで可）に移して、そこから共有する。
+
+If you built the prototype in Figma Make instead, publish it and submit the published link. Test it in a private window the same way.
+Figma Makeで作った場合は、公開（Publish）して公開リンクを提出する。同じようにプライベートウィンドウでテストすること。
+
+------------------------------------------------------------
+4. RUBRIC (100 POINTS) | 評価基準（100点）
+------------------------------------------------------------
+
+Stage 1 is graded generously: if a part is there and shows a reasonable team effort, it gets full points.
+If the link does not open, the instructor will contact your team once, and you will have 48 hours to fix the sharing settings with no penalty.
+ステージ1は甘めに評価します。その部分があり、チームとして妥当な努力が見られれば満点です。
+リンクが開けない場合は、教員がチームに一度連絡します。48時間以内に共有設定を直せば減点しません。
+
+R1  The prototype plays — 30 points | プロトタイプが再生できる — 30点
+    Full (30): the link opens without asking for access, starts on the first screen, and the main flow can be clicked through.
+    Partial (20): it opens, but some links are broken or there are dead ends.
+    Missing (0): no link, or it still does not open after the 48-hour fix.
+    満点（30）：アクセスのリクエストなしでリンクが開き、最初の画面から始まり、主な流れをクリックして進める。一部（20）：開くが、一部のリンクが切れている、または行き止まりがある。なし（0）：リンクがない、または48時間後も開けない。
+
+R2  Main task flow — 30 points | 主なタスクの流れ — 30点
+    Full (30): the user can complete one main task from start to finish, and there is at least one error or recovery moment.
+    Partial (20): the task stops partway, or there is no error or recovery moment.
+    Missing (0): only unconnected screens.
+    満点（30）：ユーザーが1つの主なタスクを最初から最後まで完了でき、エラーや回復の場面が1つ以上ある。一部（20）：タスクが途中で終わる、またはエラーや回復の場面がない。なし（0）：つながっていない画面だけ。
+
+R3  Screenshots PDF — 20 points | スクリーンショットのPDF — 20点
+    Full (20): cover page with all members and the link, the concept, and screenshots of the main flow in order, with captions.
+    Partial (10): some parts missing, for example no captions or no concept.
+    Missing (0): no PDF.
+    満点（20）：メンバー全員とリンクが載った表紙、コンセプト、主な流れのスクリーンショット（順番どおり、説明つき）。一部（10）：説明やコンセプトがないなど、一部が欠けている。なし（0）：PDFがない。
+
+R4  Team notes — 20 points | チームメモ — 20点
+    Full (20): what works, what does not work yet, 2–3 ideas for Stage 2, who did what, and AI use (or "No AI used").
+    Partial (10): notes are very short or missing some of these.
+    Missing (0): no team notes.
+    満点（20）：うまくいっていること、まだうまくいかないこと、ステージ2の改善案2〜3個、誰が何をしたか、AIの使用（または「AI不使用」）。一部（10）：メモがとても短い、または一部が欠けている。なし（0）：チームメモがない。
+
+------------------------------------------------------------
+5. SUBMISSION CHECKLIST (ADD IT AS THE LAST PAGE OF YOUR PDF)
+   提出チェックリスト（PDFの最後のページに入れる）
+------------------------------------------------------------
+
+Figma prototype link: https://www.figma.com/proto/______________
+Team name: ______________
+[ ] The link starts with https://www.figma.com/proto/ (or is a published Figma Make link)
+[ ] Shared as "Anyone with the link, can view", no password
+[ ] Tested in a private window: it starts on the first screen and plays
+[ ] The main task can be completed from start to finish
+[ ] At least one error or recovery moment
+[ ] Version "Stage 1" saved in Figma version history
+[ ] PDF TeamName_PrototypeStage1.pdf: cover page (all members, student numbers, link), concept, screenshots with captions, team notes
+[ ] No real personal information in the prototype (real names, phone numbers, addresses, photos of real people)
+[ ] AI-generated images or text labeled, and AI use described in the team notes (or "No AI used")
+[ ] AI tools used: ______________
+
+------------------------------------------------------------
+6. RULES | ルール
+------------------------------------------------------------
+
+- Use placeholder data in your prototype: invented names, no real phone numbers, addresses, or photos of real people.
+  プロトタイプには仮のデータを使う：架空の名前を使い、実在の電話番号、住所、実在の人の写真は使わない。
+- If you used AI (for example, Figma AI, ChatGPT, or an image generator) for screens, text, chatbot dialog, or images, say what you used and for what in the team notes, and label AI-generated images. AI is a tool, not a team member or author.
+  画面、文章、チャットボットの会話、画像にAI（例：Figma AI、ChatGPT、画像生成ツール）を使った場合は、何を何に使ったかをチームメモに書き、AIが生成した画像には表示をつける。AIは道具であり、チームのメンバーや著者ではない。
+- Check AI-generated content for errors and stereotypes before you keep it.
+  AIが生成したものは、残す前に誤りとステレオタイプがないか確認する。
+- Do not use logos, characters, or images you do not have the right to use.
+  使う権利のないロゴ、キャラクター、画像は使わない。
+- Do not change the Stage 1 prototype after you submit it until it is graded. Make Stage 2 changes in a copy.
+  提出後、採点が終わるまでステージ1のプロトタイプは変更しない。ステージ2の変更はコピーで行う。

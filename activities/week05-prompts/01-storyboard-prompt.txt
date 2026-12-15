@@ -129,6 +129,10 @@ PART 3: STORYBOARD ILLUSTRATION
 Draw ONE image: a storyboard sheet with 6 panels in 2 rows of 3, read left to right, each panel numbered 1–6 in a corner and no other text. Each panel shows that panel's Scene and Action. Use the VISUAL DESCRIPTION exactly so the persona looks the same in all 6 panels.
 If you cannot fit 6 clear panels into one image, say so and draw the panels one per image instead.
 One line under the image: "AI-generated storyboard illustration of a fictional persona."
+Then, under the image, give the STORY LINES: one short line per panel that tells the story when read with the pictures, numbered to match the panels:
+1. [one sentence, at most 15 words, present tense, what happens in Panel 1]
+2. ...
+(through 6). Base each line on that panel's Scene and Action, in the same language as the script. Keep these lines outside the image. If you draw the panels one per image, put each panel's story line under its image.
 
 PART 4: STORYBOARD CHECK
 - Evidence: list which panels rest mainly on [Assumption]. Name the one assumption that would change the story most if it were wrong, and say how the story would change.
