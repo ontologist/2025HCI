@@ -2,7 +2,7 @@ TEAM PROJECT: FINAL PORTFOLIO
 チームプロジェクト：最終ポートフォリオ
 
 HCI-101 Introduction to Human-Computer Interaction | Points: 100 | 配点：100点
-Due: January 12, 24:00 | 締切：1月12日 24:00
+Due: January 14, 24:00 | 締切：1月14日 24:00
 Submit: this assignment in LUNA, as group work: one PDF per team, in English or Japanese | 提出：LUNAのこの課題から、グループワークとしてチームで1つのPDF（英語または日本語）
 Work style: team (same teams as the prototype) | 進め方：チーム（プロトタイプと同じチーム）
 
