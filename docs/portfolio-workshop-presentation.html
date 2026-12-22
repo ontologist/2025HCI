@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Portfolio Workshop | 最終ポートフォリオ・ワークショップ</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reset.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/theme/white.css">
+    <style>
+        .reveal h1, .reveal h2, .reveal h3 { text-transform: none; }
+        .japanese { color: #666; font-size: 0.8em; }
+        .two-column { display: grid; grid-template-columns: 1fr 1fr; gap: 2em; }
+        .three-column { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1em; }
+        .highlight { color: #2a76dd; font-weight: bold; }
+        .emphasis { background-color: #fff3cd; padding: 0.2em 0.5em; border-radius: 4px; }
+        .box { padding: 0.6em 0.9em; border-radius: 8px; text-align: left; }
+        .box p { margin: 0.3em 0; }
+        .box h4 { margin: 0 0 0.3em 0; }
+        .reveal .box ul, .reveal .box ol { margin-top: 0.2em; margin-bottom: 0.2em; }
+        .blue { background: #e3f2fd; }
+        .purple { background: #f3e5f5; }
+        .orange { background: #fff3e0; }
+        .green { background: #e8f5e9; }
+        .red { background: #ffebee; }
+        .reveal table { font-size: 0.58em; margin: 0 auto; }
+        .reveal h2 { font-size: 1.15em !important; margin-bottom: 0.3em; }
+        .reveal h4 { font-size: 1.05em; text-transform: none; }
+        .reveal h3.japanese { font-size: 0.9em; }
+        .reveal table th, .reveal table td { padding: 0.35em 0.6em; border-bottom: 1px solid #ddd; text-align: left; }
+        .small { font-size: 0.56em; }
+        .tiny { font-size: 0.6em; color: #555; }
+        .reveal .slides {
+            height: calc(100vh - 110px) !important;
+        }
+        .reveal .slides section {
+            overflow-y: auto !important;
+            max-height: calc(100vh - 110px) !important;
+            height: 100% !important;
+            padding: 20px 60px 100px 60px !important;
+            box-sizing: border-box !important;
+        }
+        .reveal .slides section.present {
+            display: block !important;
+        }
+        .reveal .controls {
+            bottom: 20px !important;
+        }
+    </style>
+</head>
+<body>
+    <nav style="background: #2a76dd; padding: 10px; position: fixed; top: 0; left: 0; right: 0; z-index: 1000; display: flex; gap: 15px; justify-content: center; align-items: center;">
+        <a href="index.html" style="color: white; text-decoration: none; padding: 8px 15px; background: rgba(255,255,255,0.2); border-radius: 5px;">🏠 Home</a>
+        <a href="week09-presentation.html" style="color: white; text-decoration: none; padding: 8px 15px; background: rgba(255,255,255,0.2); border-radius: 5px;">💬 Week 9: Error Handling</a>
+        <a href="week12-presentation.html" style="color: white; text-decoration: none; padding: 8px 15px; background: rgba(255,255,255,0.2); border-radius: 5px;">♿ Week 12: Accessibility</a>
+    </nav>
+    <div class="reveal" style="margin-top: 50px;">
+        <div class="slides">
+
+            <!-- 1 -->
+            <section>
+                <h1>Final Portfolio Workshop</h1>
+                <h3 class="japanese">最終ポートフォリオ・ワークショップ</h3>
+                <hr>
+                <p>From your Stage 1 prototype to a finished team portfolio</p>
+                <p class="japanese">ステージ1のプロトタイプから、完成したチームのポートフォリオへ</p>
+                <p><strong>Instructor:</strong> Yuri Tijerino</p>
+                <p><strong>Fall 2026</strong> | 2026年秋学期</p>
+            </section>
+
+            <!-- 2 -->
+            <section>
+                <h2>Where We Are | 今どこにいるか</h2>
+                <div class="three-column small">
+                    <div class="box green">
+                        <h4>✅ Done | 完了</h4>
+                        <p>Prototype Stage 1 (Dec 8)</p>
+                        <p>Team presentations</p>
+                        <p class="japanese">プロトタイプ ステージ1（12月8日）<br>チーム発表</p>
+                    </div>
+                    <div class="box orange">
+                        <h4>📍 Today | 今日</h4>
+                        <p>Review and improve your prototype</p>
+                        <p>Plan the user manual and the future of your app</p>
+                        <p class="japanese">プロトタイプを見直して改善する<br>ユーザーマニュアルとアプリの将来を計画する</p>
+                    </div>
+                    <div class="box blue">
+                        <h4>🎯 Due | 締切</h4>
+                        <p><strong>Final Portfolio</strong></p>
+                        <p><strong>January 12, 24:00</strong></p>
+                        <p class="japanese">最終ポートフォリオ<br>1月12日 24:00</p>
+                    </div>
+                </div>
+                <h4 style="margin-top: 1em;">Today's Plan | 今日の流れ</h4>
+                <ol class="small">
+                    <li>Short review: chatbot errors (Week 9) and accessibility (Week 12) | 短い復習：チャットボットのエラーとアクセシビリティ</li>
+                    <li>Activity 1: review and fix your own prototype (30 min) | 活動1：自分たちのプロトタイプを見直して直す</li>
+                    <li>How to write a user manual | ユーザーマニュアルの書き方</li>
+                    <li>The future of your app: commercial plan, ethics, and law | アプリの将来：商用化、倫理、法律</li>
+                    <li>Activity 2: plan your portfolio (30 min) | 活動2：ポートフォリオを計画する</li>
+                </ol>
+            </section>
+
+            <!-- 3 -->
+            <section>
+                <h2>The Portfolio at a Glance | ポートフォリオの全体像</h2>
+                <p class="small">One PDF per team, about 20–40 pages, in English or Japanese | チームで1つのPDF、20〜40ページ程度、英語または日本語</p>
+                <table>
+                    <tr><th>Part</th><th>What | 内容</th><th>Points</th></tr>
+                    <tr><td>0</td><td>Cover, prototype link, contents | 表紙、リンク、目次</td><td>R6 Organization: 5</td></tr>
+                    <tr><td>1</td><td>Project overview (1 page) | 概要</td><td>R2: 15 (with 2.5, 2.6)</td></tr>
+                    <tr><td>2.1–2.4</td><td>Course tasks, Weeks 2–5 | 授業の課題</td><td>R1: 25</td></tr>
+                    <tr class="emphasis"><td>2.5</td><td><strong>Prototype: Stage 1, final version, improvements and why</strong> | 改善とその理由</td><td>R2 ← Activity 1</td></tr>
+                    <tr><td>2.6</td><td>Class presentation and feedback | 発表とフィードバック</td><td>R2</td></tr>
+                    <tr class="emphasis"><td>3</td><td><strong>User manual</strong> | ユーザーマニュアル</td><td>R3: 25 ← today</td></tr>
+                    <tr class="emphasis"><td>4</td><td><strong>Main functions and commercial app</strong> | 主な機能と商用アプリ</td><td>R4: 25 ← today</td></tr>
+                    <tr><td>5</td><td>Who did what, AI transparency log | 担当とAI透明性ログ</td><td>R5: 5</td></tr>
+                </table>
+                <p class="small" style="margin-top: 0.8em;">Grading is generous: if a part is there and shows real team effort, it gets full points. | 評価は甘めです。</p>
+            </section>
+
+            <!-- 4 -->
+            <section>
+                <h2>Review: When the Chatbot Gets It Wrong</h2>
+                <h3 class="japanese">復習：チャットボットがうまくいかないとき（第9週）</h3>
+                <div class="two-column small">
+                    <div class="box red">
+                        <h4>Common errors | よくあるエラー</h4>
+                        <ul>
+                            <li>The bot does not understand | 理解できない</li>
+                            <li>It understands the wrong thing | 間違って理解する</li>
+                            <li>The request is unclear | 要求があいまい</li>
+                            <li>The user makes a mistake | ユーザーが間違える</li>
+                            <li>Something fails (no data, no network) | 何かが失敗する</li>
+                        </ul>
+                    </div>
+                    <div class="box green">
+                        <h4>Good recovery | よい回復</h4>
+                        <ul>
+                            <li>Say what went wrong in plain words | 何が起きたかを分かりやすく</li>
+                            <li>1st try: rephrase. 2nd: offer buttons. 3rd: hand off to a human | 1回目：言い換え、2回目：ボタン、3回目：人へ</li>
+                            <li>Ask a clarifying question when unsure | 迷ったら確認する</li>
+                            <li>Always offer a way back or to start over | 戻る・やり直す方法を必ず用意</li>
+                            <li>Never blame the user | ユーザーを責めない</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="tiny">More detail: <a href="week09-presentation.html#/5">Week 9 slides 6–10</a></p>
+            </section>
+
+            <!-- 5 -->
+            <section>
+                <h2>Review: Accessibility for Chatbots and Smart Devices</h2>
+                <h3 class="japanese">復習：チャットボットとスマートデバイスのアクセシビリティ（第12週）</h3>
+                <div class="two-column small">
+                    <div class="box blue">
+                        <h4>Screens and devices | 画面とデバイス</h4>
+                        <ul>
+                            <li>Text contrast at least 4.5:1 | 文字のコントラスト4.5:1以上</li>
+                            <li>Tap targets at least 44 × 44 px | タップ領域44×44 px以上</li>
+                            <li>Do not use color alone to show meaning | 色だけで意味を伝えない</li>
+                            <li>Do not rely on gestures alone: add a button | ジェスチャーだけに頼らない</li>
+                            <li>Works with screen readers and large text | 読み上げ・大きな文字に対応</li>
+                        </ul>
+                    </div>
+                    <div class="box purple">
+                        <h4>Conversations | 会話</h4>
+                        <ul>
+                            <li>Several ways to answer: typing, voice, quick-reply buttons | 入力・音声・クイック返信</li>
+                            <li>Short, simple language, no jargon | 短くやさしい言葉</li>
+                            <li>Users can scroll back through the conversation | 会話履歴を見返せる</li>
+                            <li>No time limits on answers | 回答に時間制限をつけない</li>
+                            <li>Easy to go back or restart | 戻る・最初からが簡単</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="tiny">More detail: <a href="week12-presentation.html#/4">Week 12 slides 5–9 and 12</a></p>
+            </section>
+
+            <!-- 6 -->
+            <section>
+                <h2>Activity 1: Review and Fix (30 min)</h2>
+                <h3 class="japanese">活動1：見直して直す（30分）</h3>
+                <div class="three-column small">
+                    <div class="box blue">
+                        <h4>1. Play (10 min) | 再生する</h4>
+                        <p>One member plays your Stage 1 prototype as a new user. The others watch and use the two checklists from the review slides (slides 4 and 5).</p>
+                        <p class="japanese">1人が新しいユーザーとしてステージ1を操作し、他のメンバーは復習のスライド（4と5）のチェックリストで確認する。</p>
+                    </div>
+                    <div class="box orange">
+                        <h4>2. Find 3 problems (10 min) | 3つの問題を見つける</h4>
+                        <p>At least one about errors and recovery, and one about accessibility.</p>
+                        <p class="japanese">エラー・回復について1つ以上、アクセシビリティについて1つ以上。</p>
+                    </div>
+                    <div class="box green">
+                        <h4>3. Fix one now (10 min) | 1つを今直す</h4>
+                        <p>Work in a copy of the file. Take a "before" and an "after" screenshot.</p>
+                        <p class="japanese">ファイルのコピーで作業し、修正前と修正後のスクリーンショットを撮る。</p>
+                    </div>
+                </div>
+                <h4 style="margin-top: 0.8em;">Write it down like this (for Part 2.5) | パート2.5用にこう書く</h4>
+                <table class="small">
+                    <tr><th>Problem | 問題</th><th>Before → After | 修正前 → 修正後</th><th>Why (which principle) | 理由（どの原則）</th></tr>
+                    <tr><td>Bot says "Error" and stops</td><td>Rephrases, then shows 3 buttons</td><td>Fallback strategy, Week 9</td></tr>
+                    <tr><td>Gray text on white is hard to read</td><td>Darker text (contrast 7:1)</td><td>Contrast 4.5:1, Week 12</td></tr>
+                </table>
+            </section>
+
+            <!-- 7 -->
+            <section>
+                <h2>Writing a User Manual | ユーザーマニュアルの書き方</h2>
+                <p class="small">Write for someone who has <strong>never seen</strong> your prototype. If they can use it with only your manual, it works. | プロトタイプを<strong>見たことがない人</strong>のために書く。</p>
+                <div class="two-column small">
+                    <div class="box blue">
+                        <h4>Sections (Part 3) | 構成</h4>
+                        <ol>
+                            <li><strong>Getting started:</strong> what it is for, who it is for, how to open it | はじめに</li>
+                            <li><strong>Main functions:</strong> at least 3, one section each | 主な機能（3つ以上）</li>
+                            <li><strong>For chatbots:</strong> what to type or say; what the bot can and cannot do | 入力例、できること・できないこと</li>
+                            <li><strong>When something goes wrong</strong> | うまくいかないとき</li>
+                            <li><strong>Accessibility features</strong> | アクセシビリティ機能</li>
+                            <li><strong>Limitations</strong> (it is a prototype) | 制限</li>
+                        </ol>
+                    </div>
+                    <div class="box green">
+                        <h4>Tips | コツ</h4>
+                        <ul>
+                            <li>One task per section, with a goal in the title: "Plan a week of meals" | 1セクション1タスク、目的をタイトルに</li>
+                            <li>Numbered steps, one action per step | 番号つきの手順、1手順1動作</li>
+                            <li>A screenshot for every important step, with the button circled | 重要な手順にスクリーンショット</li>
+                            <li>Use the exact button names on screen | 画面のボタン名をそのまま使う</li>
+                            <li>Test it: give it to someone outside your team | チーム外の人に試してもらう</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 8 -->
+            <section>
+                <h2>Example Manual Page | マニュアルの例</h2>
+                <p class="tiny">An invented chatbot, used only as an example | 例として作った架空のチャットボット</p>
+                <div class="box blue small" style="max-width: 1000px; margin: 0 auto;">
+                    <h4>3. Plan a week of meals | 1週間の献立を立てる</h4>
+                    <p><strong>What it does:</strong> MealMate suggests seven dinners based on your budget and the food you do not eat.</p>
+                    <ol>
+                        <li>On the home screen, tap <strong>Plan my week</strong>. <span class="tiny">[screenshot 3-1, button circled]</span></li>
+                        <li>Answer the bot's question about your budget. Tap a button (for example, <strong>¥5,000</strong>) or type an amount.</li>
+                        <li>Tap the foods you do not eat, then tap <strong>Done</strong>. <span class="tiny">[screenshot 3-2]</span></li>
+                        <li>Check the plan. Tap a meal to swap it for another one. <span class="tiny">[screenshot 3-3]</span></li>
+                    </ol>
+                    <p><strong>Try saying:</strong> "Cheaper meals, please" · "No fish this week" · "Something quick on Tuesday"</p>
+                    <p><strong>If something goes wrong:</strong> If the bot says "I didn't catch that," tap one of the suggested buttons, or tap <strong>Start over</strong> at the top.</p>
+                    <p><strong>Limitation:</strong> Prices are examples only. The prototype does not check real store prices.</p>
+                </div>
+            </section>
+
+            <!-- 9 -->
+            <section>
+                <h2>The Future of Your App | アプリの将来</h2>
+                <h3 class="japanese">パート4.2：商用アプリにするか？ 「はい」「たぶん」「いいえ」</h3>
+                <p class="small">Every answer is fine. <strong>The reasons are what count.</strong> | どの答えでもよい。大事なのは理由。</p>
+                <div class="two-column small">
+                    <div class="box green">
+                        <h4>If yes or maybe | 「はい」「たぶん」</h4>
+                        <ul>
+                            <li>Who would use it? Who would pay? | 誰が使い、誰が払う？</li>
+                            <li>Similar apps already out there, and how yours is different | 似たアプリとの違い</li>
+                            <li>How it makes money or gets funding | 収益・資金</li>
+                            <li>What still has to be built: real AI, back end, data, security | まだ作るもの</li>
+                            <li>Your next 3 steps and the main risks | 次の3ステップと主なリスク</li>
+                        </ul>
+                    </div>
+                    <div class="box orange">
+                        <h4>If no | 「いいえ」</h4>
+                        <ul>
+                            <li>Why not? (too small a market, already solved, too risky, …) | なぜ？</li>
+                            <li>What would have to change for it to be worth building? | 何が変われば作る価値が出るか</li>
+                        </ul>
+                        <h4>Check your facts | 事実を確認</h4>
+                        <p>Competitors, prices, and laws: give a source for each. AI and websites can be wrong or out of date. | 出典を示す</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 10 -->
+            <section>
+                <h2>Ethics and Law for a Real App | 本物のアプリの倫理と法律</h2>
+                <p class="small">Every team includes these, whatever the answer was | 答えにかかわらず全チームが書く</p>
+                <div class="three-column small">
+                    <div class="box blue">
+                        <h4>🔒 Personal information | 個人情報</h4>
+                        <p><strong>Japan's Act on the Protection of Personal Information (APPI)</strong></p>
+                        <ul>
+                            <li>Tell users what data you collect and why | 何を、なぜ集めるかを伝える</li>
+                            <li>Get consent before sharing data with others or collecting sensitive data such as health | 第三者提供や要配慮個人情報には同意</li>
+                            <li>Keep it secure; collect only what you need | 安全に管理、必要最小限</li>
+                        </ul>
+                    </div>
+                    <div class="box purple">
+                        <h4>♿ Accessibility | アクセシビリティ</h4>
+                        <ul>
+                            <li>Since April 2024, businesses in Japan must make <strong>reasonable accommodation</strong> for people with disabilities (障害者差別解消法) | 合理的配慮の提供が義務化</li>
+                            <li>Web standard: <strong>JIS X 8341-3</strong> (based on WCAG) | Web基準</li>
+                            <li>Which features from your manual help? | マニュアルのどの機能が役立つ？</li>
+                        </ul>
+                    </div>
+                    <div class="box orange">
+                        <h4>🤖 AI transparency | AIの透明性</h4>
+                        <ul>
+                            <li>Tell users they are talking to an AI, not a person | AIと話していると伝える</li>
+                            <li>Say what the AI may get wrong, and offer a human or a check | 間違いうることを伝え、人や確認手段を用意</li>
+                            <li>Watch for bias in answers | 回答の偏りに注意</li>
+                            <li>Rules are changing (Japan's AI Promotion Act, 2025; the EU AI Act) | ルールは変化中</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="tiny" style="margin-top: 0.8em;">This is a starting point, not legal advice. Check the current law and cite your sources. | これは出発点であり、法的助言ではありません。最新の法律を確認し、出典を示すこと。</p>
+            </section>
+
+            <!-- 11 -->
+            <section>
+                <h2>Activity 2: Plan Your Portfolio (30 min)</h2>
+                <h3 class="japanese">活動2：ポートフォリオを計画する（30分）</h3>
+                <div class="three-column small">
+                    <div class="box blue">
+                        <h4>1. Manual outline (10 min) | マニュアルの骨組み</h4>
+                        <p>List your 3+ main functions as section titles. For each, write the steps in a few words and note which screenshots you need.</p>
+                        <p class="japanese">主な機能3つ以上をセクション名として書き、それぞれの手順と必要なスクリーンショットをメモする。</p>
+                    </div>
+                    <div class="box orange">
+                        <h4>2. Yes, maybe, or no? (10 min) | 商用化する？</h4>
+                        <p>Decide as a team. Write 3 reasons and one point each for personal information, accessibility, and AI transparency.</p>
+                        <p class="japanese">チームで決め、理由3つと、個人情報・アクセシビリティ・AI透明性について1点ずつ書く。</p>
+                    </div>
+                    <div class="box green">
+                        <h4>3. Who does what (10 min) | 分担</h4>
+                        <p>Fill in the table below. Set a team deadline <strong>before</strong> January 12 to put the PDF together.</p>
+                        <p class="japanese">下の表を埋め、1月12日<strong>より前</strong>にPDFをまとめるチームの締切を決める。</p>
+                    </div>
+                </div>
+                <table class="small" style="margin-top: 0.8em;">
+                    <tr><th>Part</th><th>Who | 担当</th><th>Draft by | 下書き締切</th></tr>
+                    <tr><td>0–1 Cover, contents, overview</td><td>______</td><td>______</td></tr>
+                    <tr><td>2 Course tasks, prototype, presentation</td><td>______</td><td>______</td></tr>
+                    <tr><td>3 User manual</td><td>______</td><td>______</td></tr>
+                    <tr><td>4 Functions and future</td><td>______</td><td>______</td></tr>
+                    <tr><td>5 Contributions, AI log, final check</td><td>______</td><td>______</td></tr>
+                </table>
+            </section>
+
+            <!-- 12 -->
+            <section>
+                <h2>Before You Go | 帰る前に</h2>
+                <div class="box emphasis" style="text-align: center;">
+                    <h3>Final Portfolio due January 12, 24:00</h3>
+                    <p>One PDF per team · English or Japanese · LUNA group work (one member submits)</p>
+                    <p class="japanese">最終ポートフォリオ 1月12日 24:00 締切 · チームで1つのPDF · 英語または日本語 · LUNAのグループ課題（1人が提出）</p>
+                </div>
+                <ul class="small" style="margin-top: 1em;">
+                    <li>Check that your final prototype link opens in a private window | 最終プロトタイプのリンクをプライベートウィンドウで確認</li>
+                    <li>Keep a log of your AI use as you go, and label AI-generated images | AIの使用を記録し、AI生成画像に表示をつける</li>
+                    <li>Write in your own words; AI is a tool, not an author | 自分たちの言葉で書く。AIは道具であり著者ではない</li>
+                    <li>Use placeholder data only: no real people's names, photos, or contact details | 仮のデータのみを使う</li>
+                    <li>Add the submission checklist from LUNA as the last page | LUNAの提出チェックリストを最後のページに</li>
+                </ul>
+                <p class="small">The full instructions and rubric are in the LUNA assignment. | 詳しい説明と評価基準はLUNAの課題にあります。</p>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            center: true,
+            slideNumber: true,
+            transition: 'slide',
+            width: 1400,
+            height: 900,
+            margin: 0.1,
+        });
+    </script>
+</body>
+</html>
